@@ -740,27 +740,27 @@ LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 2025-10-24 04:19:56,262 - dia.crew - INFO - Creating the TechnicalLearningRoadmapCrew...
 2025-10-24 04:19:56,344 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:19:58,982 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:19:58,982 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API "HTTP/1.1 200 OK"
 2025-10-24 04:19:58,989 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:00,395 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:02,156 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:02,156 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:02,159 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:13,361 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:15,472 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:15,472 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:15,476 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:16,700 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:19,689 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:19,689 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:19,692 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:21,061 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:27,756 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:27,756 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:27,759 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:27,816 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:37,688 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:37,688 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:37,691 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:37,774 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
@@ -768,11 +768,11 @@ LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 2025-10-24 04:20:37,788 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:39,239 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:39,239 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:39,242 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:20:40,761 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:40,761 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:40,764 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:20:41,087 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:41,087 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:41,089 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:41,824 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
@@ -780,23 +780,23 @@ LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 2025-10-24 04:20:43,555 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:44,453 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:44,453 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:44,457 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:46,039 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:48,031 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:48,031 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:48,034 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:20:48,133 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:48,133 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:48,135 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:20:48,976 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:48,976 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:48,980 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:50,115 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:52,025 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:52,025 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:52,029 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:54,020 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:20:57,683 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:20:57,683 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:20:57,686 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:20:57,786 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
@@ -827,19 +827,19 @@ LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 2025-10-24 04:23:04,565 - dia.crew - INFO - Creating the TechnicalLearningRoadmapCrew...
 2025-10-24 04:23:04,657 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:07,604 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:07,604 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:07,611 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:08,930 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:10,984 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:10,984 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:10,990 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:11,760 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:17,536 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:17,536 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:17,538 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:17,578 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:28,187 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:28,187 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:28,190 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:28,267 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
@@ -847,11 +847,11 @@ LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 2025-10-24 04:23:28,281 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:30,676 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:30,676 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:30,679 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:23:30,759 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:30,759 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:30,762 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:23:31,155 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:31,155 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:31,157 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:32,420 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
@@ -859,55 +859,55 @@ LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 2025-10-24 04:23:33,141 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:33,924 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:33,924 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:33,927 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:23:34,536 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:34,536 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:34,539 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:35,588 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 2025-10-24 04:23:36,336 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:36,996 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:36,996 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:36,999 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:23:37,926 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:37,926 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:37,929 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:23:38,126 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:38,126 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:38,128 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:39,588 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
 2025-10-24 04:23:39,719 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:41,110 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:41,110 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:41,114 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:42,886 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:44,469 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:44,469 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:44,472 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
-2025-10-24 04:23:44,571 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:44,571 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:44,573 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:46,154 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:47,667 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:47,667 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:47,670 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:49,145 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:50,811 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:50,811 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:50,816 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:52,700 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:54,504 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:54,504 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:54,507 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:56,195 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:23:58,311 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:23:58,311 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:23:58,314 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:23:59,984 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:24:04,136 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:24:04,136 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:24:04,139 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:24:04,283 - LiteLLM - INFO - 
 LiteLLM completion() model= gemini-2.5-flash; provider = gemini
-2025-10-24 04:24:26,145 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyBlzZtS9MsDIYIXs6ao4OxtpxGHFxxwhxc "HTTP/1.1 200 OK"
+2025-10-24 04:24:26,145 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=API_KEY "HTTP/1.1 200 OK"
 2025-10-24 04:24:26,149 - LiteLLM - INFO - Wrapper: Completed Call, calling success_handler
 2025-10-24 04:24:26,282 - dia.main - INFO - Crew kickoff completed.
 2025-10-24 04:24:26,283 - dia.main - INFO - Roadmap saved to learning_roadmap.md. Raw result: Thought: I have gathered all the necessary inputs: prerequisites, the detailed concept list structured into modules, the three project ideas with varying difficulty, and the list of educational resources. My task is to synthesize these into a final, structured 'Learning Roadmap' in Markdown format, including a final critique. I will ensure the logical flow and difficulty curve are clearly articulated in the critique.

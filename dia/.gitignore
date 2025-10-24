@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.DS_Store
+pyproject.toml
+.venv/
+uv.lock/

@@ -1,0 +1,56 @@
+# config/tasks.yaml
+# Defines all 6 tasks for the Technical Learning Roadmap Crew
+
+# --- 1. Sequential Start ---
+
+deconstruct_topic_task:
+  description: "Analyze the full technical skill/topic: {skill_topic}. You must use the 'scrape_website_tool' to do a broad search on the topic to understand its common structural components. Break the topic down into 4 high-level modules (e.g., Fundamentals, Core, Advanced, Projects)."
+  expected_output: "A numbered list of 4 high-level learning modules derived from the input topic."
+  agent: topic_deconstructer
+
+validate_prereqs_task:
+  description: "Read the high-level modules provided by the deconstructer. Identify and list the 3-5 most essential prerequisite skills or knowledge areas required for success in this domain."
+  expected_output: "A numbered list of 3-5 specific prerequisite skills."
+  agent: prerequisite_validator
+  context: # Depends on the output of the deconstruction task
+    - deconstruct_topic_task
+
+# --- 2. Parallel Middle ---
+# These 3 tasks run simultaneously after the topic is deconstructed.
+
+research_concepts_task:
+  description: "Take the 4 high-level modules from the deconstructer. For each module, use the 'serper_dev_tool' to search for and list 5-7 specific, current concepts or technologies that belong in that module."
+  expected_output: "A structured list (dictionary or Markdown) mapping each of the 4 modules to its 5-7 core concepts."
+  agent: concepts_researcher
+  context: # Depends on the topic deconstruction
+    - deconstruct_topic_task
+  async_execution: true
+
+generate_projects_task:
+  description: "Using the main topic and the 4 high-level modules, use the 'serper_dev_tool' to find and list 3 practical project ideas. The projects must range in difficulty (Beginner, Intermediate, Advanced) and align with the skills learned in the modules."
+  expected_output: "A list of 3 project ideas, each clearly marked with a difficulty level and a brief description."
+  agent: project_generator
+  context: 
+    - deconstruct_topic_task
+  async_execution: true
+
+curate_resources_task:
+  description: "Using the main topic, use the 'serper_dev_tool' to search for and compile a list of 3-5 high-quality, free, and accessible external learning resources (e.g., links to official documentation, free online courses, highly-rated books)."
+  expected_output: "A bulleted list of 3-5 resources, including the resource title and a link/brief description."
+  agent: resource_curator
+  context: 
+    - deconstruct_topic_task
+  async_execution: true
+
+# --- 3. Sequential End ---
+
+compile_roadmap_task:
+  description: "Compile the prerequisites, the concept list, the project ideas, and the resources into a final, structured 'Learning Roadmap'. The report should be in Markdown format and include dedicated sections for Prerequisites, Core Modules (with concepts), Suggested Projects, Resources, and a final Critique/Validation section."
+  expected_output: "A well-formatted Markdown file ('learning_roadmap.md') containing the complete, synthesized Learning Roadmap."
+  agent: roadmap_architect_critic
+  context: # Depends on the output of ALL four research tasks
+    - validate_prereqs_task
+    - research_concepts_task
+    - generate_projects_task
+    - curate_resources_task
+  output_file: "learning_roadmap.md"
